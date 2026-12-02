@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-02T19:45:21.364330+00:00",
+  "updated_at_utc": "2026-12-02T20:00:35.152877+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -662,7 +662,7 @@
       "group_slug": "pessoal",
       "avatar_url": "https://yt3.ggpht.com/rIRARjk3cqb5Hmji7bzt9JRRC38lS7Sg1pyI8drTQdhXB-1S9sHlKbWkx4xrPXdPLcK94ogRdw=s240-c-k-c0x00ffffff-no-rj",
       "vph_60m": 138,
-      "vph_48h": 8.8,
+      "vph_48h": 8.7,
       "history_lifetime": [
         {
           "day": "2023-10-12",
@@ -3254,6 +3254,13 @@
           "minutes": 1.5,
           "net_subs": 0,
           "is_realtime": true
+        },
+        {
+          "day": "2026-11-30",
+          "type": "video",
+          "views": 8,
+          "minutes": 12.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-01",
@@ -10735,6 +10742,27 @@
           "label": "Pesquisa do YouTube",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-11-30",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 2
+        },
+        {
+          "day": "2026-11-30",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 5
+        },
+        {
+          "day": "2026-11-30",
+          "source": "YT_OTHER_PAGE",
+          "label": "Navegação / Início",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -10943,6 +10971,12 @@
           "net_subs": 0
         },
         {
+          "day": "2026-11-30",
+          "views": 8,
+          "minutes": 12.0,
+          "net_subs": 0
+        },
+        {
           "day": "2026-12-01",
           "views": 14,
           "minutes": 21.0,
@@ -11045,21 +11079,21 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 54221,
+          "views": 54227,
           "pct": 86.3
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 5096,
+          "views": 5097,
           "pct": 8.1
         },
         {
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
-          "views": 2640,
+          "views": 2641,
           "pct": 4.2
         },
         {
@@ -11073,7 +11107,7 @@
       "audience_status": {
         "subscribed_views": 1419,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61377,
+        "unsubscribed_views": 61385,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
@@ -16882,10 +16916,9 @@
         {
           "day": "2026-11-30",
           "type": "video",
-          "views": 2,
-          "minutes": 3.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 1,
+          "minutes": 0.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-02",
@@ -17485,6 +17518,13 @@
           "label": "Navegação / Início",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-11-30",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -17598,8 +17638,8 @@
         },
         {
           "day": "2026-11-30",
-          "views": 2,
-          "minutes": 3.0,
+          "views": 1,
+          "minutes": 0.0,
           "net_subs": 0
         },
         {
@@ -17651,7 +17691,7 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 4221,
+          "views": 4222,
           "pct": 97.2
         },
         {
@@ -17679,7 +17719,7 @@
       "audience_status": {
         "subscribed_views": 0,
         "subscribed_pct": 0.0,
-        "unsubscribed_views": 4341,
+        "unsubscribed_views": 4342,
         "unsubscribed_pct": 100.0
       },
       "engagement": {
