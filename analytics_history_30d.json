@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-03T19:45:29.792903+00:00",
+  "updated_at_utc": "2026-12-03T20:00:29.705115+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -655,7 +655,7 @@
       "group": "Pessoais (Vitor)",
       "group_slug": "pessoal",
       "avatar_url": "https://yt3.ggpht.com/rIRARjk3cqb5Hmji7bzt9JRRC38lS7Sg1pyI8drTQdhXB-1S9sHlKbWkx4xrPXdPLcK94ogRdw=s240-c-k-c0x00ffffff-no-rj",
-      "vph_60m": 137,
+      "vph_60m": 139,
       "vph_48h": 8.8,
       "history_lifetime": [
         {
@@ -3260,9 +3260,8 @@
           "day": "2026-12-01",
           "type": "video",
           "views": 14,
-          "minutes": 21.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "minutes": 40.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-02",
@@ -3283,8 +3282,8 @@
         {
           "day": "2026-12-03",
           "type": "video",
-          "views": 8,
-          "minutes": 12.0,
+          "views": 10,
+          "minutes": 15.0,
           "net_subs": 0,
           "is_realtime": true
         }
@@ -10765,6 +10764,20 @@
           "label": "Navegação / Início",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-01",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 7
+        },
+        {
+          "day": "2026-12-01",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 7
         }
       ],
       "history_30d": [
@@ -10975,7 +10988,7 @@
         {
           "day": "2026-12-01",
           "views": 14,
-          "minutes": 21.0,
+          "minutes": 40.0,
           "net_subs": 0
         },
         {
@@ -10992,8 +11005,8 @@
         },
         {
           "day": "2026-12-03",
-          "views": 8,
-          "minutes": 12.0,
+          "views": 10,
+          "minutes": 15.0,
           "net_subs": 0
         }
       ],
@@ -11081,21 +11094,21 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 54227,
+          "views": 54231,
           "pct": 86.3
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 5097,
+          "views": 5104,
           "pct": 8.1
         },
         {
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
-          "views": 2641,
+          "views": 2644,
           "pct": 4.2
         },
         {
@@ -11109,13 +11122,13 @@
       "audience_status": {
         "subscribed_views": 1419,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61385,
+        "unsubscribed_views": 61399,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
-        "likes": 3678,
+        "likes": 3679,
         "comments": 77,
-        "shares": 216,
+        "shares": 217,
         "subscribers_gained": 364,
         "subscribers_lost": 42,
         "net_subscribers": 322
