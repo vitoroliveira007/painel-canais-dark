@@ -16,8 +16,8 @@
     "retention_dur_7d_canal": "9m 36s",
     "impressions_7d_canal": 0,
     "ctr_7d_canal": 0.0,
-    "reach_status": "ERRO",
-    "reach_message": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+    "reach_status": "OK",
+    "reach_message": "6 dia(s) processados",
     "video_meta_map": {
       "GzhxN8KXdG8": {
         "video_id": "GzhxN8KXdG8",
@@ -1314,7 +1314,7 @@
       ]
     },
     "snapshot_window_hours": 0.0,
-    "updated_at_utc": "2026-12-05T22:45:19.962955+00:00"
+    "updated_at_utc": "2026-12-05T23:00:27.143322+00:00"
   },
   "biblia": {
     "canal_titulo": "Bíblia Oculta",
@@ -1325,9 +1325,9 @@
     "total_videos_publicos": 11,
     "total_videos_agendados": 0,
     "total_views_canal": 454,
-    "views_60m_canal": 138,
-    "views_48h_canal": 1466,
-    "views_7d_canal": 1466,
+    "views_60m_canal": 140,
+    "views_48h_canal": 1464,
+    "views_7d_canal": 1464,
     "watch_minutes_7d_canal": 122.0,
     "retention_pct_7d_canal": 34.07,
     "retention_dur_7d_canal": "3m 11s",
@@ -2845,13 +2845,13 @@
         "published_at": "2026-11-23T22:30:27Z",
         "published_formatted": "23/11 19:30",
         "thumbnail": "https://i.ytimg.com/vi/zy2sjAByRzw/mqdefault.jpg",
-        "views_total": 2,
+        "views_total": 4,
         "likes": 0,
         "comments": 0,
         "url": "https://youtu.be/zy2sjAByRzw",
         "is_pub_last_48h": false,
-        "delta_60m": 1,
-        "delta_48h": 1,
+        "delta_60m": 3,
+        "delta_48h": 3,
         "window_h": 168.25
       },
       "-fwhEGPoEbo": {
@@ -2897,7 +2897,7 @@
         "url": "https://youtu.be/mNdybiet22g",
         "is_pub_last_48h": false,
         "delta_60m": 0,
-        "delta_48h": 5,
+        "delta_48h": 3,
         "window_h": 168.25
       },
       "LDp8-yq91kk": {
@@ -2936,7 +2936,7 @@
         "is_public": false,
         "published_at": "2026-11-16T09:55:10Z",
         "published_formatted": "16/11 06:55",
-        "thumbnail": "https://i9.ytimg.com/vi/-zYMLkJVJkc/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLA8xFWBEYxW-iDTWAA2I8_VrMl2LQ",
+        "thumbnail": "https://i9.ytimg.com/vi/-zYMLkJVJkc/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAEULGgpH7qeSeP_J5R7O_hedKJlQ",
         "views_total": 0,
         "likes": 0,
         "comments": 0,
@@ -3173,7 +3173,7 @@
         "url": "https://youtu.be/sOLN_hYgW9M",
         "is_pub_last_48h": false,
         "delta_60m": 0,
-        "delta_48h": 5,
+        "delta_48h": 4,
         "window_h": 168.25
       },
       "Vjr8uQRJ8PA": {
@@ -3219,7 +3219,7 @@
         "url": "https://youtu.be/nsX-nqN9DMM",
         "is_pub_last_48h": false,
         "delta_60m": 0,
-        "delta_48h": 2,
+        "delta_48h": 1,
         "window_h": 168.25
       }
     },
@@ -5926,8 +5926,8 @@
       {
         "day": "2026-12-05",
         "type": "video",
-        "views": 5,
-        "minutes": 7.5,
+        "views": 7,
+        "minutes": 10.5,
         "net_subs": 0,
         "is_realtime": true
       }
@@ -12602,7 +12602,7 @@
         "source": "RELATED_VIDEO",
         "label": "Vídeos Sugeridos",
         "type": "video",
-        "views": 17
+        "views": 15
       },
       {
         "day": "2026-11-02",
@@ -13684,8 +13684,8 @@
       },
       {
         "day": "2026-12-05",
-        "views": 5,
-        "minutes": 7.5,
+        "views": 7,
+        "minutes": 10.5,
         "net_subs": 0
       }
     ],
@@ -13695,11 +13695,11 @@
       "title": "RAABE: A Única Casa Que NÃO Caiu em Jericó",
       "url": "https://youtu.be/zy2sjAByRzw",
       "thumbnail": "https://i.ytimg.com/vi/zy2sjAByRzw/mqdefault.jpg",
-      "views": 2,
+      "views": 4,
       "published_formatted": "23/11 19:30",
-      "rank": 10,
+      "rank": 9,
       "out_of": 10,
-      "diff_pct": -98.9,
+      "diff_pct": -97.8,
       "avg_prev": 180
     },
     "top_countries": [
@@ -13969,7 +13969,7 @@
       ]
     },
     "snapshot_window_hours": 168.25,
-    "updated_at_utc": "2026-12-05T22:45:19.962955+00:00"
+    "updated_at_utc": "2026-12-05T23:00:27.143322+00:00"
   },
   "indiano_doc": {
     "canal_titulo": "Conta Desativada 2",
@@ -15393,7 +15393,7 @@
         "source": "RELATED_VIDEO",
         "label": "Vídeos Sugeridos",
         "type": "video",
-        "views": 77
+        "views": 76
       },
       {
         "day": "2026-11-01",
@@ -16269,7 +16269,7 @@
       ]
     },
     "snapshot_window_hours": 0.0,
-    "updated_at_utc": "2026-12-05T22:45:19.962955+00:00"
+    "updated_at_utc": "2026-12-05T23:00:27.143322+00:00"
   },
   "espaco": {
     "canal_titulo": "Conta Desativada1",
@@ -18407,7 +18407,7 @@
         "source": "NO_LINK_OTHER",
         "label": "Direto / Desconhecido",
         "type": "video",
-        "views": 2
+        "views": 4
       },
       {
         "day": "2026-11-01",
@@ -18428,7 +18428,7 @@
         "source": "RELATED_VIDEO",
         "label": "Vídeos Sugeridos",
         "type": "video",
-        "views": 14
+        "views": 12
       },
       {
         "day": "2026-11-02",
@@ -19065,7 +19065,7 @@
       ]
     },
     "snapshot_window_hours": 0.0,
-    "updated_at_utc": "2026-12-05T22:45:19.962955+00:00"
+    "updated_at_utc": "2026-12-05T23:00:27.143322+00:00"
   },
   "novela": {
     "canal_titulo": "Lorena Vane",
@@ -19076,16 +19076,16 @@
     "total_videos_publicos": 6,
     "total_videos_agendados": 0,
     "total_views_canal": 910,
-    "views_60m_canal": 0,
-    "views_48h_canal": 20,
-    "views_7d_canal": 20,
+    "views_60m_canal": 1,
+    "views_48h_canal": 21,
+    "views_7d_canal": 21,
     "watch_minutes_7d_canal": 70.0,
     "retention_pct_7d_canal": 18.08,
     "retention_dur_7d_canal": "4m 26s",
     "impressions_7d_canal": 216,
     "ctr_7d_canal": 4.63,
-    "reach_status": "ERRO",
-    "reach_message": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+    "reach_status": "OK",
+    "reach_message": "6 dia(s) processados",
     "video_meta_map": {
       "uKSEnO70BRI": {
         "video_id": "uKSEnO70BRI",
@@ -19147,13 +19147,13 @@
         "published_at": "2026-11-02T22:30:17Z",
         "published_formatted": "02/11 19:30",
         "thumbnail": "https://i.ytimg.com/vi/54YKEDgtwZM/mqdefault.jpg",
-        "views_total": 104,
+        "views_total": 105,
         "likes": 3,
         "comments": 0,
         "url": "https://youtu.be/54YKEDgtwZM",
         "is_pub_last_48h": false,
-        "delta_60m": 0,
-        "delta_48h": 5,
+        "delta_60m": 1,
+        "delta_48h": 6,
         "window_h": 168.25
       },
       "QFjn3iV4aRE": {
@@ -19238,7 +19238,7 @@
         "is_public": false,
         "published_at": "2026-09-17T21:47:41Z",
         "published_formatted": "17/09 18:47",
-        "thumbnail": "https://i9.ytimg.com/vi/mnV6GYY1JNQ/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCjy4ZKB-DZgUS4ekZ7EkMzomfGPQ",
+        "thumbnail": "https://i9.ytimg.com/vi/mnV6GYY1JNQ/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLCjHE6mzHEzPLv08W9Vwbbq3a7FRA",
         "views_total": 0,
         "likes": 0,
         "comments": 0,
@@ -19261,7 +19261,7 @@
         "is_public": false,
         "published_at": "2026-09-15T21:47:24Z",
         "published_formatted": "15/09 18:47",
-        "thumbnail": "https://i9.ytimg.com/vi/lHwKPpJIc68/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLC8pfqy2pJgP6NoJzhTF15Scbvu0g",
+        "thumbnail": "https://i9.ytimg.com/vi/lHwKPpJIc68/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLDZeeJeAMRLm3xat0biQmH5HrXarw",
         "views_total": 4,
         "likes": 0,
         "comments": 0,
@@ -19284,7 +19284,7 @@
         "is_public": false,
         "published_at": "2026-09-14T22:17:38Z",
         "published_formatted": "14/09 19:17",
-        "thumbnail": "https://i9.ytimg.com/vi/ouslZ6GZpzI/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLAgnxWzUlz8l9-pIKMN4JJ5kSaXRQ",
+        "thumbnail": "https://i9.ytimg.com/vi/ouslZ6GZpzI/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLDO8RECJppqahJ9vWy2-1mq5_wOvg",
         "views_total": 1,
         "likes": 0,
         "comments": 0,
@@ -19307,7 +19307,7 @@
         "is_public": false,
         "published_at": "2026-09-13T16:07:24Z",
         "published_formatted": "13/09 13:07",
-        "thumbnail": "https://i9.ytimg.com/vi/9dcz_S9rZqU/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLDyf-NtZWmXjHsGylmDM-MmWGk-Vw",
+        "thumbnail": "https://i9.ytimg.com/vi/9dcz_S9rZqU/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLD8R-dAMbXZoHTYIgxbKtCw_6rfyA",
         "views_total": 7,
         "likes": 0,
         "comments": 0,
@@ -19330,7 +19330,7 @@
         "is_public": false,
         "published_at": "2026-09-11T21:45:39Z",
         "published_formatted": "11/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/--qd76mMLqo/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCe7XFiWrrP0TPCsEC-ZKO6h_EtBg",
+        "thumbnail": "https://i9.ytimg.com/vi/--qd76mMLqo/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLBgbzW8U9IOhAK1kBvIyhECcvs9Xw",
         "views_total": 4,
         "likes": 0,
         "comments": 0,
@@ -19353,7 +19353,7 @@
         "is_public": false,
         "published_at": "2026-09-10T21:45:41Z",
         "published_formatted": "10/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/Q-lavp-X1LI/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLD1zfnt6fHyxX9pEkOJeDH-VNDl6g",
+        "thumbnail": "https://i9.ytimg.com/vi/Q-lavp-X1LI/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLDfUTCUjZMKtJw7jrM2KH-OnIp2fA",
         "views_total": 7,
         "likes": 1,
         "comments": 0,
@@ -19376,7 +19376,7 @@
         "is_public": false,
         "published_at": "2026-09-09T21:45:49Z",
         "published_formatted": "09/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/ti9aFPVIMCQ/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLAv1_iGM-XtdVE2yVKRIglfh4LGig",
+        "thumbnail": "https://i9.ytimg.com/vi/ti9aFPVIMCQ/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLBqN__J5pw557F514PiLrkbymzIqQ",
         "views_total": 18,
         "likes": 1,
         "comments": 0,
@@ -19399,7 +19399,7 @@
         "is_public": false,
         "published_at": "2026-09-08T23:48:25Z",
         "published_formatted": "08/09 20:48",
-        "thumbnail": "https://i9.ytimg.com/vi/SfTDhGKWoCI/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCP7Bx-MTmMA5g6NEIohysEkqzjYg",
+        "thumbnail": "https://i9.ytimg.com/vi/SfTDhGKWoCI/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLA5vGpptamhU9WpM9Oq7HGb7dM3IQ",
         "views_total": 2,
         "likes": 0,
         "comments": 0,
@@ -19422,7 +19422,7 @@
         "is_public": false,
         "published_at": "2026-09-07T21:45:47Z",
         "published_formatted": "07/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/hFcnEnN3eO4/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCXLpQhYhTMRYK5Yywky9vCX3qmAA",
+        "thumbnail": "https://i9.ytimg.com/vi/hFcnEnN3eO4/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLCNliqhhYSWJwt-Ov5K5DKn6EJG0w",
         "views_total": 10,
         "likes": 0,
         "comments": 0,
@@ -19445,7 +19445,7 @@
         "is_public": false,
         "published_at": "2026-09-06T21:45:39Z",
         "published_formatted": "06/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/v11oL6AlNaM/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLB9F4gfNvwsgEqAMqv5QnZt6DgwAA",
+        "thumbnail": "https://i9.ytimg.com/vi/v11oL6AlNaM/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAtK29cnnxsd9U9B7rVxvU7aCS6mw",
         "views_total": 0,
         "likes": 0,
         "comments": 0,
@@ -19468,7 +19468,7 @@
         "is_public": false,
         "published_at": "2026-09-05T21:45:43Z",
         "published_formatted": "05/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/tQAr-ntUFAw/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCezt6akWqMr4Zh0OLWQ0T4edh4dw",
+        "thumbnail": "https://i9.ytimg.com/vi/tQAr-ntUFAw/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLB4DPIQM33BF7ZyLCHvx2k3Z5BSag",
         "views_total": 2,
         "likes": 0,
         "comments": 0,
@@ -19491,7 +19491,7 @@
         "is_public": false,
         "published_at": "2026-09-04T21:45:40Z",
         "published_formatted": "04/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/zqbBdBPkGQg/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLB2k4sv-VQakUyPJcVhxEayod67Ag",
+        "thumbnail": "https://i9.ytimg.com/vi/zqbBdBPkGQg/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLA6yRcfLcRpauuU7Hh--4F2mCITkg",
         "views_total": 1141,
         "likes": 20,
         "comments": 0,
@@ -19514,7 +19514,7 @@
         "is_public": false,
         "published_at": "2026-09-03T21:45:35Z",
         "published_formatted": "03/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/58Mbr0suq4w/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCwtuydFf8_vikwlG2hjE1r7fpf4g",
+        "thumbnail": "https://i9.ytimg.com/vi/58Mbr0suq4w/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLBnf3IQ5aAh-1ELdJSd-m115WTkIQ",
         "views_total": 12,
         "likes": 0,
         "comments": 0,
@@ -19537,7 +19537,7 @@
         "is_public": false,
         "published_at": "2026-09-02T21:45:40Z",
         "published_formatted": "02/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/oJCDDqCUckE/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCIuCUJW4Y6E0XJJqKbbZ5v7-FBdw",
+        "thumbnail": "https://i9.ytimg.com/vi/oJCDDqCUckE/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAFYcER74yrYrVuZXA4x7QI4yrEBQ",
         "views_total": 333,
         "likes": 7,
         "comments": 0,
@@ -19560,7 +19560,7 @@
         "is_public": false,
         "published_at": "2026-09-01T21:45:37Z",
         "published_formatted": "01/09 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/n0UMOCe4FAY/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLAlTnReFwT6-PRshL9kN_wtja5CKA",
+        "thumbnail": "https://i9.ytimg.com/vi/n0UMOCe4FAY/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAsDiXnJHmqsWMdDzmm_fyFTvWr-g",
         "views_total": 22,
         "likes": 1,
         "comments": 0,
@@ -19583,7 +19583,7 @@
         "is_public": false,
         "published_at": "2026-08-31T21:45:40Z",
         "published_formatted": "31/08 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/JXPuboCt4WA/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLA6eBz7ldoMay-MwwIvKDtduWplnw",
+        "thumbnail": "https://i9.ytimg.com/vi/JXPuboCt4WA/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLB2RA1U27TAexu3YIXKtRFetKhACA",
         "views_total": 35,
         "likes": 2,
         "comments": 0,
@@ -19606,7 +19606,7 @@
         "is_public": false,
         "published_at": "2026-08-30T21:45:40Z",
         "published_formatted": "30/08 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/RbBL4Bi2Ml4/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLDknGX6ies4fCAvz3Pfjfq-X13rmw",
+        "thumbnail": "https://i9.ytimg.com/vi/RbBL4Bi2Ml4/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAv3z8mzim8250l08KZAxuOZa2Fgg",
         "views_total": 7,
         "likes": 0,
         "comments": 0,
@@ -19629,7 +19629,7 @@
         "is_public": false,
         "published_at": "2026-08-29T21:45:40Z",
         "published_formatted": "29/08 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/8mF5tLo6-e8/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLDP_wU6bIH78t_TzwQME9TXc2qkeA",
+        "thumbnail": "https://i9.ytimg.com/vi/8mF5tLo6-e8/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAuoSzqpblpuOi0U0g93V1CTm7h5w",
         "views_total": 222,
         "likes": 6,
         "comments": 0,
@@ -19652,7 +19652,7 @@
         "is_public": false,
         "published_at": "2026-08-28T21:45:40Z",
         "published_formatted": "28/08 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/Tbbc7Gsar0c/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLBsYVrdNvENM6e24SrWWOvkahsdVw",
+        "thumbnail": "https://i9.ytimg.com/vi/Tbbc7Gsar0c/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLBOWcDdhq-6dDCkBJlJzfLVClK0mg",
         "views_total": 48,
         "likes": 2,
         "comments": 0,
@@ -19675,7 +19675,7 @@
         "is_public": false,
         "published_at": "2026-08-27T21:45:45Z",
         "published_formatted": "27/08 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/mmWy2IDfR3s/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCHSwwLGQQi3DLVrAKyC1f1Dhwg3g",
+        "thumbnail": "https://i9.ytimg.com/vi/mmWy2IDfR3s/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLC51L5eleaZe01uv3YGEy0kG6OKgA",
         "views_total": 21,
         "likes": 0,
         "comments": 0,
@@ -19698,7 +19698,7 @@
         "is_public": false,
         "published_at": "2026-08-26T21:45:41Z",
         "published_formatted": "26/08 18:45",
-        "thumbnail": "https://i9.ytimg.com/vi/etdNh-rfRMA/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCZveKy9XxyOe4HO61owUo_tHMJGA",
+        "thumbnail": "https://i9.ytimg.com/vi/etdNh-rfRMA/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLACx3_uD7bqC6qlpwMfv4ZEDDuIXQ",
         "views_total": 45,
         "likes": 1,
         "comments": 0,
@@ -19721,7 +19721,7 @@
         "is_public": false,
         "published_at": "2026-08-25T23:15:41Z",
         "published_formatted": "25/08 20:15",
-        "thumbnail": "https://i9.ytimg.com/vi/_NjGWBfmvMk/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCmOXtGHHOPegWadSMlz1K0n3WwcQ",
+        "thumbnail": "https://i9.ytimg.com/vi/_NjGWBfmvMk/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLB93E_cdtlx8h_z61ExNQGpkqkZPA",
         "views_total": 37,
         "likes": 2,
         "comments": 0,
@@ -19744,7 +19744,7 @@
         "is_public": false,
         "published_at": "2026-08-25T01:20:58Z",
         "published_formatted": "24/08 22:20",
-        "thumbnail": "https://i9.ytimg.com/vi/7I_1X6zMN4Y/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLDvAC1pl_1PAxv-KkEYzSfnjOrepg",
+        "thumbnail": "https://i9.ytimg.com/vi/7I_1X6zMN4Y/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAR8uPFojnCtrMRwATppPYY4S5FrA",
         "views_total": 8,
         "likes": 0,
         "comments": 0,
@@ -19792,7 +19792,7 @@
       {
         "video_id": "mmWy2IDfR3s",
         "title": "Capítulo 4 • Acordo com o Bilionário | Novela de Romance #Shorts",
-        "thumbnail": "https://i9.ytimg.com/vi/mmWy2IDfR3s/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCHSwwLGQQi3DLVrAKyC1f1Dhwg3g",
+        "thumbnail": "https://i9.ytimg.com/vi/mmWy2IDfR3s/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLC51L5eleaZe01uv3YGEy0kG6OKgA",
         "url": "https://youtu.be/mmWy2IDfR3s",
         "views_total": 21,
         "views_7d": 21,
@@ -19804,7 +19804,7 @@
       {
         "video_id": "58Mbr0suq4w",
         "title": "Capítulo 2 • Fora dos Meus Limites | A Madrugada Proibida #Shorts",
-        "thumbnail": "https://i9.ytimg.com/vi/58Mbr0suq4w/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLCwtuydFf8_vikwlG2hjE1r7fpf4g",
+        "thumbnail": "https://i9.ytimg.com/vi/58Mbr0suq4w/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLBnf3IQ5aAh-1ELdJSd-m115WTkIQ",
         "url": "https://youtu.be/58Mbr0suq4w",
         "views_total": 12,
         "views_7d": 12,
@@ -19816,7 +19816,7 @@
       {
         "video_id": "8mF5tLo6-e8",
         "title": "Capítulo 6 • Acordo com o Bilionário | Novela de Romance #Shorts",
-        "thumbnail": "https://i9.ytimg.com/vi/8mF5tLo6-e8/mqdefault.jpg?sqp=COyn0tgG&rs=AOn4CLDP_wU6bIH78t_TzwQME9TXc2qkeA",
+        "thumbnail": "https://i9.ytimg.com/vi/8mF5tLo6-e8/mqdefault.jpg?sqp=CPCu0tgG&rs=AOn4CLAuoSzqpblpuOi0U0g93V1CTm7h5w",
         "url": "https://youtu.be/8mF5tLo6-e8",
         "views_total": 222,
         "views_7d": 222,
@@ -20438,8 +20438,8 @@
       {
         "day": "2026-12-05",
         "type": "video",
-        "views": 1,
-        "minutes": 1.5,
+        "views": 2,
+        "minutes": 3.0,
         "net_subs": 0,
         "is_realtime": true
       }
@@ -21227,7 +21227,7 @@
         "source": "NO_LINK_OTHER",
         "label": "Direto / Desconhecido",
         "type": "video",
-        "views": 1
+        "views": 2
       },
       {
         "day": "2026-11-01",
@@ -21908,8 +21908,8 @@
       },
       {
         "day": "2026-12-05",
-        "views": 1,
-        "minutes": 1.5,
+        "views": 2,
+        "minutes": 3.0,
         "net_subs": 0
       }
     ],
@@ -21957,7 +21957,7 @@
         "device": "MOBILE",
         "label": "Celular / Mobile",
         "icon": "smartphone",
-        "views": 2398,
+        "views": 2399,
         "pct": 80.2
       },
       {
@@ -21985,7 +21985,7 @@
     "audience_status": {
       "subscribed_views": 90,
       "subscribed_pct": 3.0,
-      "unsubscribed_views": 2900,
+      "unsubscribed_views": 2901,
       "unsubscribed_pct": 97.0
     },
     "engagement": {
@@ -22148,7 +22148,7 @@
       ]
     },
     "snapshot_window_hours": 168.25,
-    "updated_at_utc": "2026-12-05T22:45:19.962955+00:00"
+    "updated_at_utc": "2026-12-05T23:00:27.143322+00:00"
   },
   "hearttangle": {
     "canal_titulo": "HeartTangle",
@@ -23682,7 +23682,7 @@
       ]
     },
     "snapshot_window_hours": 168.25,
-    "updated_at_utc": "2026-12-05T22:45:19.962955+00:00"
+    "updated_at_utc": "2026-12-05T23:00:27.143322+00:00"
   },
   "segredos_olga": {
     "canal_titulo": "Segredos da Olga",
@@ -24503,6 +24503,6 @@
       "has_data": false
     },
     "snapshot_window_hours": 168.25,
-    "updated_at_utc": "2026-12-05T22:45:19.962955+00:00"
+    "updated_at_utc": "2026-12-05T23:00:27.143322+00:00"
   }
 }
