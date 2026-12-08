@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-08T06:45:18.083251+00:00",
+  "updated_at_utc": "2026-12-08T07:00:30.531643+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -625,7 +625,7 @@
       "group": "Pessoais (Vitor)",
       "group_slug": "pessoal",
       "avatar_url": "https://yt3.ggpht.com/rIRARjk3cqb5Hmji7bzt9JRRC38lS7Sg1pyI8drTQdhXB-1S9sHlKbWkx4xrPXdPLcK94ogRdw=s240-c-k-c0x00ffffff-no-rj",
-      "vph_60m": 138,
+      "vph_60m": 137,
       "vph_48h": 8.6,
       "history_lifetime": [
         {
@@ -3288,8 +3288,8 @@
         {
           "day": "2026-12-08",
           "type": "video",
-          "views": 1,
-          "minutes": 1.5,
+          "views": 0,
+          "minutes": 0.0,
           "net_subs": 0,
           "is_realtime": true
         }
@@ -11102,8 +11102,8 @@
         },
         {
           "day": "2026-12-08",
-          "views": 1,
-          "minutes": 1.5,
+          "views": 0,
+          "minutes": 0.0,
           "net_subs": 0
         }
       ],
@@ -15194,8 +15194,8 @@
         {
           "day": "2026-12-04",
           "type": "video",
-          "views": 12,
-          "minutes": 35.0,
+          "views": 9,
+          "minutes": 32.0,
           "net_subs": 0
         },
         {
@@ -16553,14 +16553,14 @@
           "source": "SUBSCRIBER",
           "label": "Feed de Inscrições",
           "type": "video",
-          "views": 3
+          "views": 1
         },
         {
           "day": "2026-12-04",
           "source": "RELATED_VIDEO",
           "label": "Vídeos Sugeridos",
           "type": "video",
-          "views": 9
+          "views": 8
         },
         {
           "day": "2026-12-05",
@@ -16700,8 +16700,8 @@
         },
         {
           "day": "2026-12-04",
-          "views": 12,
-          "minutes": 35.0,
+          "views": 9,
+          "minutes": 32.0,
           "net_subs": 0
         },
         {
@@ -16779,14 +16779,14 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 2409,
+          "views": 2407,
           "pct": 80.1
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 409,
+          "views": 408,
           "pct": 13.6
         },
         {
@@ -16807,7 +16807,7 @@
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 3.0,
-        "unsubscribed_views": 2918,
+        "unsubscribed_views": 2915,
         "unsubscribed_pct": 97.0
       },
       "engagement": {
