@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-09T19:45:23.497792+00:00",
+  "updated_at_utc": "2026-12-09T20:00:28.250952+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -3265,10 +3265,9 @@
         {
           "day": "2026-12-07",
           "type": "video",
-          "views": 2,
-          "minutes": 3.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 1,
+          "minutes": 0.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-08",
@@ -10883,6 +10882,13 @@
           "label": "Pesquisa do YouTube",
           "type": "video",
           "views": 2
+        },
+        {
+          "day": "2026-12-07",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -11092,8 +11098,8 @@
         },
         {
           "day": "2026-12-07",
-          "views": 2,
-          "minutes": 3.0,
+          "views": 1,
+          "minutes": 0.0,
           "net_subs": 0
         },
         {
@@ -11199,7 +11205,7 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 54247,
+          "views": 54248,
           "pct": 86.3
         },
         {
@@ -11207,7 +11213,7 @@
           "label": "TV Conectada",
           "icon": "tv",
           "views": 5123,
-          "pct": 8.2
+          "pct": 8.1
         },
         {
           "device": "DESKTOP",
@@ -11227,11 +11233,11 @@
       "audience_status": {
         "subscribed_views": 1420,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61441,
+        "unsubscribed_views": 61442,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
-        "likes": 3677,
+        "likes": 3678,
         "comments": 77,
         "shares": 217,
         "subscribers_gained": 364,
@@ -15211,10 +15217,9 @@
         {
           "day": "2026-12-07",
           "type": "video",
-          "views": 29,
-          "minutes": 43.5,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 23,
+          "minutes": 70.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-08",
@@ -16592,6 +16597,27 @@
           "label": "Vídeos Sugeridos",
           "type": "video",
           "views": 20
+        },
+        {
+          "day": "2026-12-07",
+          "source": "NO_LINK_OTHER",
+          "label": "Direto / Desconhecido",
+          "type": "video",
+          "views": 1
+        },
+        {
+          "day": "2026-12-07",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 3
+        },
+        {
+          "day": "2026-12-07",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 19
         }
       ],
       "history_30d": [
@@ -16729,8 +16755,8 @@
         },
         {
           "day": "2026-12-07",
-          "views": 29,
-          "minutes": 43.5,
+          "views": 23,
+          "minutes": 70.0,
           "net_subs": 0
         },
         {
@@ -16770,9 +16796,9 @@
           "code": "BR",
           "name": "Brasil",
           "flag": "🇧🇷",
-          "views": 2223,
-          "watch_minutes": 3423.0,
-          "pct": 93.5
+          "views": 2244,
+          "watch_minutes": 3490.0,
+          "pct": 93.6
         },
         {
           "code": "PT",
@@ -16796,22 +16822,22 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 2424,
-          "pct": 80.1
+          "views": 2435,
+          "pct": 79.9
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 412,
-          "pct": 13.6
+          "views": 424,
+          "pct": 13.9
         },
         {
           "device": "TABLET",
           "label": "Tablet",
           "icon": "tablet",
           "views": 105,
-          "pct": 3.5
+          "pct": 3.4
         },
         {
           "device": "DESKTOP",
@@ -16824,11 +16850,11 @@
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 3.0,
-        "unsubscribed_views": 2936,
+        "unsubscribed_views": 2959,
         "unsubscribed_pct": 97.0
       },
       "engagement": {
-        "likes": 89,
+        "likes": 90,
         "comments": 5,
         "shares": 18,
         "subscribers_gained": 37,
@@ -18044,6 +18070,13 @@
           "net_subs": 0
         },
         {
+          "day": "2026-12-07",
+          "type": "video",
+          "views": 1,
+          "minutes": 24.0,
+          "net_subs": 0
+        },
+        {
           "day": "2026-12-08",
           "type": "video",
           "views": 1,
@@ -18201,6 +18234,13 @@
           "label": "Pesquisa do YouTube",
           "type": "video",
           "views": 4
+        },
+        {
+          "day": "2026-12-07",
+          "source": "EXT_URL",
+          "label": "Sites Externos",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -18277,6 +18317,12 @@
           "net_subs": 0
         },
         {
+          "day": "2026-12-07",
+          "views": 1,
+          "minutes": 24.0,
+          "net_subs": 0
+        },
+        {
           "day": "2026-12-08",
           "views": 1,
           "minutes": 1.5,
@@ -18314,22 +18360,22 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 19,
-          "pct": 63.3
+          "views": 20,
+          "pct": 64.5
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
           "views": 8,
-          "pct": 26.7
+          "pct": 25.8
         },
         {
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
           "views": 3,
-          "pct": 10.0
+          "pct": 9.7
         }
       ],
       "audience_status": {
