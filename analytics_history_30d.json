@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-12T19:45:20.538553+00:00",
+  "updated_at_utc": "2026-12-12T20:00:27.161985+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -9953,7 +9953,7 @@
           "source": "RELATED_VIDEO",
           "label": "Vídeos Sugeridos",
           "type": "video",
-          "views": 17
+          "views": 15
         },
         {
           "day": "2026-11-02",
@@ -12143,7 +12143,7 @@
           "source": "RELATED_VIDEO",
           "label": "Vídeos Sugeridos",
           "type": "video",
-          "views": 77
+          "views": 76
         },
         {
           "day": "2026-11-01",
@@ -14059,7 +14059,7 @@
           "source": "NO_LINK_OTHER",
           "label": "Direto / Desconhecido",
           "type": "video",
-          "views": 2
+          "views": 4
         },
         {
           "day": "2026-11-01",
@@ -14080,7 +14080,7 @@
           "source": "RELATED_VIDEO",
           "label": "Vídeos Sugeridos",
           "type": "video",
-          "views": 14
+          "views": 12
         },
         {
           "day": "2026-11-02",
@@ -14555,7 +14555,7 @@
       "group": "Pessoais (Vitor)",
       "group_slug": "pessoal",
       "avatar_url": "https://yt3.ggpht.com/GvkrbIFed7MJzRUtmKbOctx9f7-Az6du7c2VVq7FMf9LqUbyzO4zuMzmO7_MrAj8wWNj1d5Q1Q=s240-c-k-c0x00ffffff-no-rj",
-      "vph_60m": 5,
+      "vph_60m": 0,
       "vph_48h": 0.2,
       "history_lifetime": [
         {
@@ -15193,10 +15193,9 @@
         {
           "day": "2026-12-10",
           "type": "video",
-          "views": 32,
-          "minutes": 48.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 26,
+          "minutes": 111.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-11",
@@ -16006,7 +16005,7 @@
           "source": "NO_LINK_OTHER",
           "label": "Direto / Desconhecido",
           "type": "video",
-          "views": 1
+          "views": 2
         },
         {
           "day": "2026-11-01",
@@ -16630,6 +16629,34 @@
           "label": "Vídeos Sugeridos",
           "type": "video",
           "views": 32
+        },
+        {
+          "day": "2026-12-10",
+          "source": "NO_LINK_OTHER",
+          "label": "Direto / Desconhecido",
+          "type": "video",
+          "views": 2
+        },
+        {
+          "day": "2026-12-10",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 3
+        },
+        {
+          "day": "2026-12-10",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 20
+        },
+        {
+          "day": "2026-12-10",
+          "source": "YT_OTHER_PAGE",
+          "label": "Navegação / Início",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -16767,8 +16794,8 @@
         },
         {
           "day": "2026-12-10",
-          "views": 32,
-          "minutes": 48.0,
+          "views": 26,
+          "minutes": 111.0,
           "net_subs": 0
         },
         {
@@ -16808,9 +16835,9 @@
           "code": "BR",
           "name": "Brasil",
           "flag": "🇧🇷",
-          "views": 2296,
-          "watch_minutes": 3700.0,
-          "pct": 93.7
+          "views": 2320,
+          "watch_minutes": 3812.0,
+          "pct": 93.8
         },
         {
           "code": "PT",
@@ -16834,21 +16861,21 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 2465,
-          "pct": 79.2
+          "views": 2478,
+          "pct": 78.9
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 453,
-          "pct": 14.6
+          "views": 466,
+          "pct": 14.8
         },
         {
           "device": "TABLET",
           "label": "Tablet",
           "icon": "tablet",
-          "views": 106,
+          "views": 107,
           "pct": 3.4
         },
         {
@@ -16862,7 +16889,7 @@
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 2.9,
-        "unsubscribed_views": 3022,
+        "unsubscribed_views": 3049,
         "unsubscribed_pct": 97.1
       },
       "engagement": {
