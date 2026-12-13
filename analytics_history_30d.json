@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-13T19:45:26.955435+00:00",
+  "updated_at_utc": "2026-12-13T20:00:28.138538+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -3259,6 +3259,13 @@
           "minutes": 3.0,
           "net_subs": 0,
           "is_realtime": true
+        },
+        {
+          "day": "2026-12-11",
+          "type": "video",
+          "views": 1,
+          "minutes": 10.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-12",
@@ -10894,6 +10901,13 @@
           "label": "Navegação / Início",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-11",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -11096,6 +11110,12 @@
           "net_subs": 0
         },
         {
+          "day": "2026-12-11",
+          "views": 1,
+          "minutes": 10.0,
+          "net_subs": 0
+        },
+        {
           "day": "2026-12-12",
           "views": 1,
           "minutes": 1.5,
@@ -11205,8 +11225,8 @@
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 5123,
-          "pct": 8.1
+          "views": 5124,
+          "pct": 8.2
         },
         {
           "device": "DESKTOP",
@@ -11226,7 +11246,7 @@
       "audience_status": {
         "subscribed_views": 1421,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61443,
+        "unsubscribed_views": 61444,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
@@ -15190,10 +15210,9 @@
         {
           "day": "2026-12-11",
           "type": "video",
-          "views": 20,
-          "minutes": 30.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 15,
+          "minutes": 92.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-12",
@@ -16662,6 +16681,34 @@
           "label": "Navegação / Início",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-11",
+          "source": "NO_LINK_OTHER",
+          "label": "Direto / Desconhecido",
+          "type": "video",
+          "views": 1
+        },
+        {
+          "day": "2026-12-11",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 2
+        },
+        {
+          "day": "2026-12-11",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 10
+        },
+        {
+          "day": "2026-12-11",
+          "source": "YT_OTHER_PAGE",
+          "label": "Navegação / Início",
+          "type": "video",
+          "views": 2
         }
       ],
       "history_30d": [
@@ -16799,8 +16846,8 @@
         },
         {
           "day": "2026-12-11",
-          "views": 20,
-          "minutes": 30.0,
+          "views": 15,
+          "minutes": 92.0,
           "net_subs": 0
         },
         {
@@ -16840,8 +16887,8 @@
           "code": "BR",
           "name": "Brasil",
           "flag": "🇧🇷",
-          "views": 2320,
-          "watch_minutes": 3812.0,
+          "views": 2333,
+          "watch_minutes": 3904.0,
           "pct": 93.8
         },
         {
@@ -16866,15 +16913,15 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 2477,
-          "pct": 78.9
+          "views": 2481,
+          "pct": 78.7
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 466,
-          "pct": 14.9
+          "views": 477,
+          "pct": 15.1
         },
         {
           "device": "TABLET",
@@ -16894,7 +16941,7 @@
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 2.9,
-        "unsubscribed_views": 3048,
+        "unsubscribed_views": 3063,
         "unsubscribed_pct": 97.1
       },
       "engagement": {
