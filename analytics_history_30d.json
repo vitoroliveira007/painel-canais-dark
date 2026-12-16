@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-16T19:58:13.087957+00:00",
+  "updated_at_utc": "2026-12-16T20:00:26.912088+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -3261,9 +3261,8 @@
           "day": "2026-12-14",
           "type": "video",
           "views": 4,
-          "minutes": 6.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "minutes": 0.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-15",
@@ -10920,6 +10919,13 @@
           "label": "Pesquisa do YouTube",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-14",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 4
         }
       ],
       "history_30d": [
@@ -11106,7 +11112,7 @@
         {
           "day": "2026-12-14",
           "views": 4,
-          "minutes": 6.0,
+          "minutes": 0.0,
           "net_subs": 0
         },
         {
@@ -11212,7 +11218,7 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 54252,
+          "views": 54255,
           "pct": 86.3
         },
         {
@@ -11226,7 +11232,7 @@
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
-          "views": 2653,
+          "views": 2654,
           "pct": 4.2
         },
         {
@@ -11240,7 +11246,7 @@
       "audience_status": {
         "subscribed_views": 1421,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61447,
+        "unsubscribed_views": 61451,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
@@ -18126,6 +18132,13 @@
           "is_realtime": true
         },
         {
+          "day": "2026-12-14",
+          "type": "video",
+          "views": 1,
+          "minutes": 0.0,
+          "net_subs": 0
+        },
+        {
           "day": "2026-12-15",
           "type": "video",
           "views": 1,
@@ -18290,6 +18303,13 @@
           "label": "Sites Externos",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-14",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -18348,6 +18368,12 @@
           "net_subs": 0
         },
         {
+          "day": "2026-12-14",
+          "views": 1,
+          "minutes": 0.0,
+          "net_subs": 0
+        },
+        {
           "day": "2026-12-15",
           "views": 1,
           "minutes": 1.5,
@@ -18385,22 +18411,22 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 20,
-          "pct": 64.5
+          "views": 21,
+          "pct": 65.6
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
           "views": 8,
-          "pct": 25.8
+          "pct": 25.0
         },
         {
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
           "views": 3,
-          "pct": 9.7
+          "pct": 9.4
         }
       ],
       "audience_status": {
