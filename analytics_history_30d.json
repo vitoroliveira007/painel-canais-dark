@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-17T19:45:23.604358+00:00",
+  "updated_at_utc": "2026-12-17T20:00:22.068600+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -3267,10 +3267,9 @@
         {
           "day": "2026-12-15",
           "type": "video",
-          "views": 3,
-          "minutes": 4.5,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 4,
+          "minutes": 0.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-16",
@@ -10934,6 +10933,20 @@
           "label": "Pesquisa do YouTube",
           "type": "video",
           "views": 4
+        },
+        {
+          "day": "2026-12-15",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 3
+        },
+        {
+          "day": "2026-12-15",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -11113,8 +11126,8 @@
         },
         {
           "day": "2026-12-15",
-          "views": 3,
-          "minutes": 4.5,
+          "views": 4,
+          "minutes": 0.0,
           "net_subs": 0
         },
         {
@@ -11228,13 +11241,13 @@
           "label": "TV Conectada",
           "icon": "tv",
           "views": 5124,
-          "pct": 8.2
+          "pct": 8.1
         },
         {
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
-          "views": 2654,
+          "views": 2658,
           "pct": 4.2
         },
         {
@@ -11248,7 +11261,7 @@
       "audience_status": {
         "subscribed_views": 1421,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61451,
+        "unsubscribed_views": 61455,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
