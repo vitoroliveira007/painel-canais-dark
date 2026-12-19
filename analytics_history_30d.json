@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-19T19:45:31.513618+00:00",
+  "updated_at_utc": "2026-12-19T20:00:30.757995+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -3269,10 +3269,9 @@
         {
           "day": "2026-12-17",
           "type": "video",
-          "views": 1,
-          "minutes": 1.5,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 2,
+          "minutes": 0.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-18",
@@ -10957,6 +10956,13 @@
           "label": "Pesquisa do YouTube",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-17",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 2
         }
       ],
       "history_30d": [
@@ -11124,8 +11130,8 @@
         },
         {
           "day": "2026-12-17",
-          "views": 1,
-          "minutes": 1.5,
+          "views": 2,
+          "minutes": 0.0,
           "net_subs": 0
         },
         {
@@ -11231,7 +11237,7 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 54256,
+          "views": 54258,
           "pct": 86.3
         },
         {
@@ -11259,7 +11265,7 @@
       "audience_status": {
         "subscribed_views": 1421,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61455,
+        "unsubscribed_views": 61457,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
@@ -15179,10 +15185,9 @@
         {
           "day": "2026-12-17",
           "type": "video",
-          "views": 1,
-          "minutes": 1.5,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 3,
+          "minutes": 45.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-18",
@@ -16714,6 +16719,20 @@
           "label": "Feed de Inscrições",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-17",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 2
+        },
+        {
+          "day": "2026-12-17",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -16839,8 +16858,8 @@
         },
         {
           "day": "2026-12-17",
-          "views": 1,
-          "minutes": 1.5,
+          "views": 3,
+          "minutes": 45.0,
           "net_subs": 0
         },
         {
@@ -16906,21 +16925,21 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 2489,
+          "views": 2490,
           "pct": 78.2
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 496,
+          "views": 497,
           "pct": 15.6
         },
         {
           "device": "TABLET",
           "label": "Tablet",
           "icon": "tablet",
-          "views": 107,
+          "views": 108,
           "pct": 3.4
         },
         {
@@ -16934,7 +16953,7 @@
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 2.8,
-        "unsubscribed_views": 3092,
+        "unsubscribed_views": 3095,
         "unsubscribed_pct": 97.2
       },
       "engagement": {
