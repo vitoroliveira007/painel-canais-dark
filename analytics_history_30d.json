@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-22T19:45:21.630838+00:00",
+  "updated_at_utc": "2026-12-22T20:00:31.442921+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -15182,10 +15182,9 @@
         {
           "day": "2026-12-20",
           "type": "video",
-          "views": 2,
-          "minutes": 3.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "views": 7,
+          "minutes": 9.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-21",
@@ -16731,6 +16730,20 @@
           "label": "Vídeos Sugeridos",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-20",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 1
+        },
+        {
+          "day": "2026-12-20",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 6
         }
       ],
       "history_30d": [
@@ -16856,8 +16869,8 @@
         },
         {
           "day": "2026-12-20",
-          "views": 2,
-          "minutes": 3.0,
+          "views": 7,
+          "minutes": 9.0,
           "net_subs": 0
         },
         {
@@ -16923,35 +16936,35 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 2490,
-          "pct": 78.2
+          "views": 2492,
+          "pct": 78.1
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 497,
-          "pct": 15.6
+          "views": 500,
+          "pct": 15.7
         },
         {
           "device": "TABLET",
           "label": "Tablet",
           "icon": "tablet",
-          "views": 108,
+          "views": 109,
           "pct": 3.4
         },
         {
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
-          "views": 90,
-          "pct": 2.8
+          "views": 91,
+          "pct": 2.9
         }
       ],
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 2.8,
-        "unsubscribed_views": 3095,
+        "unsubscribed_views": 3102,
         "unsubscribed_pct": 97.2
       },
       "engagement": {
