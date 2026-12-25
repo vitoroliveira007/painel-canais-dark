@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-25T04:15:22.795439+00:00",
+  "updated_at_utc": "2026-12-25T04:30:25.954154+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -16752,7 +16752,7 @@
           "source": "RELATED_VIDEO",
           "label": "Vídeos Sugeridos",
           "type": "video",
-          "views": 8
+          "views": 7
         },
         {
           "day": "2026-12-22",
@@ -16948,7 +16948,7 @@
           "label": "TV Conectada",
           "icon": "tv",
           "views": 505,
-          "pct": 15.7
+          "pct": 15.8
         },
         {
           "device": "TABLET",
@@ -16961,14 +16961,14 @@
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
-          "views": 92,
-          "pct": 2.9
+          "views": 91,
+          "pct": 2.8
         }
       ],
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 2.8,
-        "unsubscribed_views": 3117,
+        "unsubscribed_views": 3116,
         "unsubscribed_pct": 97.2
       },
       "engagement": {
