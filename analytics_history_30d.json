@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-27T19:45:23.344302+00:00",
+  "updated_at_utc": "2026-12-27T20:00:33.239668+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -17235,6 +17235,13 @@
           "is_realtime": true
         },
         {
+          "day": "2026-12-25",
+          "type": "video",
+          "views": 1,
+          "minutes": 11.0,
+          "net_subs": 0
+        },
+        {
           "day": "2026-12-26",
           "type": "video",
           "views": 1,
@@ -17868,6 +17875,13 @@
           "label": "Feed de Inscrições",
           "type": "video",
           "views": 2
+        },
+        {
+          "day": "2026-12-25",
+          "source": "SUBSCRIBER",
+          "label": "Feed de Inscrições",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -17917,6 +17931,12 @@
           "day": "2026-12-23",
           "views": 1,
           "minutes": 1.5,
+          "net_subs": 0
+        },
+        {
+          "day": "2026-12-25",
+          "views": 1,
+          "minutes": 11.0,
           "net_subs": 0
         },
         {
@@ -17974,7 +17994,7 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 4226,
+          "views": 4227,
           "pct": 97.2
         },
         {
@@ -18002,7 +18022,7 @@
       "audience_status": {
         "subscribed_views": 0,
         "subscribed_pct": 0.0,
-        "unsubscribed_views": 4346,
+        "unsubscribed_views": 4347,
         "unsubscribed_pct": 100.0
       },
       "engagement": {
