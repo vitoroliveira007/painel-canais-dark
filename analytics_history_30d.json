@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-12-30T23:45:20.957930+00:00",
+  "updated_at_utc": "2026-12-31T00:00:28.146678+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -180,7 +180,7 @@
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "shorts",
           "views": 0,
           "minutes": 0.0,
@@ -188,7 +188,7 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "video",
           "views": 0,
           "minutes": 0.0,
@@ -473,13 +473,13 @@
       ],
       "history_30d": [
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
@@ -3305,6 +3305,14 @@
         },
         {
           "day": "2026-12-30",
+          "type": "video",
+          "views": 1,
+          "minutes": 1.5,
+          "net_subs": 0,
+          "is_realtime": true
+        },
+        {
+          "day": "2026-12-31",
           "type": "shorts",
           "views": 0,
           "minutes": 0.0,
@@ -3312,10 +3320,10 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "video",
-          "views": 1,
-          "minutes": 1.5,
+          "views": 0,
+          "minutes": 0.0,
           "net_subs": 0,
           "is_realtime": true
         }
@@ -10996,12 +11004,6 @@
       ],
       "history_30d": [
         {
-          "day": "2026-11-30",
-          "views": 8,
-          "minutes": 12.0,
-          "net_subs": 0
-        },
-        {
           "day": "2026-12-01",
           "views": 14,
           "minutes": 40.0,
@@ -11123,14 +11125,20 @@
         },
         {
           "day": "2026-12-30",
+          "views": 1,
+          "minutes": 1.5,
+          "net_subs": 0
+        },
+        {
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
-          "views": 1,
-          "minutes": 1.5,
+          "day": "2026-12-31",
+          "views": 0,
+          "minutes": 0.0,
           "net_subs": 0
         }
       ],
@@ -11513,7 +11521,7 @@
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "shorts",
           "views": 0,
           "minutes": 0.0,
@@ -11521,7 +11529,7 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "video",
           "views": 0,
           "minutes": 0.0,
@@ -12730,13 +12738,13 @@
       ],
       "history_30d": [
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
@@ -13156,7 +13164,7 @@
           "net_subs": -1
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "shorts",
           "views": 0,
           "minutes": 0.0,
@@ -13164,7 +13172,7 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "video",
           "views": 0,
           "minutes": 0.0,
@@ -14401,13 +14409,13 @@
       ],
       "history_30d": [
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
@@ -15216,6 +15224,14 @@
         },
         {
           "day": "2026-12-30",
+          "type": "video",
+          "views": 20,
+          "minutes": 30.0,
+          "net_subs": 0,
+          "is_realtime": true
+        },
+        {
+          "day": "2026-12-31",
           "type": "shorts",
           "views": 0,
           "minutes": 0.0,
@@ -15223,10 +15239,10 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "video",
-          "views": 20,
-          "minutes": 30.0,
+          "views": 0,
+          "minutes": 0.0,
           "net_subs": 0,
           "is_realtime": true
         }
@@ -16951,14 +16967,20 @@
         },
         {
           "day": "2026-12-30",
+          "views": 20,
+          "minutes": 30.0,
+          "net_subs": 0
+        },
+        {
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
-          "views": 20,
-          "minutes": 30.0,
+          "day": "2026-12-31",
+          "views": 0,
+          "minutes": 0.0,
           "net_subs": 0
         }
       ],
@@ -17347,7 +17369,7 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "shorts",
           "views": 0,
           "minutes": 0.0,
@@ -17355,7 +17377,7 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "video",
           "views": 0,
           "minutes": 0.0,
@@ -17990,12 +18012,6 @@
       ],
       "history_30d": [
         {
-          "day": "2026-11-30",
-          "views": 1,
-          "minutes": 0.0,
-          "net_subs": 0
-        },
-        {
           "day": "2026-12-19",
           "views": 1,
           "minutes": 0.0,
@@ -18044,13 +18060,13 @@
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
@@ -18354,7 +18370,7 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "shorts",
           "views": 0,
           "minutes": 0.0,
@@ -18362,7 +18378,7 @@
           "is_realtime": true
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "type": "video",
           "views": 0,
           "minutes": 0.0,
@@ -18545,13 +18561,13 @@
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
         },
         {
-          "day": "2026-12-30",
+          "day": "2026-12-31",
           "views": 0,
           "minutes": 0.0,
           "net_subs": 0
