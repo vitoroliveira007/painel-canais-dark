@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2027-01-01T19:45:18.080342+00:00",
+  "updated_at_utc": "2027-01-01T20:00:29.555010+00:00",
   "channels": {
     "stickman": {
       "title": "Conta Desativada 3",
@@ -3307,9 +3307,8 @@
           "day": "2026-12-30",
           "type": "video",
           "views": 1,
-          "minutes": 1.5,
-          "net_subs": 0,
-          "is_realtime": true
+          "minutes": 0.0,
+          "net_subs": 0
         },
         {
           "day": "2027-01-01",
@@ -11000,6 +10999,13 @@
           "label": "Pesquisa do YouTube",
           "type": "video",
           "views": 1
+        },
+        {
+          "day": "2026-12-30",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 1
         }
       ],
       "history_30d": [
@@ -11120,7 +11126,7 @@
         {
           "day": "2026-12-30",
           "views": 1,
-          "minutes": 1.5,
+          "minutes": 0.0,
           "net_subs": 0
         },
         {
@@ -11220,7 +11226,7 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 54259,
+          "views": 54260,
           "pct": 86.3
         },
         {
@@ -11248,7 +11254,7 @@
       "audience_status": {
         "subscribed_views": 1421,
         "subscribed_pct": 2.3,
-        "unsubscribed_views": 61458,
+        "unsubscribed_views": 61459,
         "unsubscribed_pct": 97.7
       },
       "engagement": {
@@ -15227,9 +15233,8 @@
           "day": "2026-12-30",
           "type": "video",
           "views": 20,
-          "minutes": 30.0,
-          "net_subs": 0,
-          "is_realtime": true
+          "minutes": 154.0,
+          "net_subs": 0
         },
         {
           "day": "2026-12-31",
@@ -16852,6 +16857,27 @@
           "label": "Vídeos Sugeridos",
           "type": "video",
           "views": 14
+        },
+        {
+          "day": "2026-12-30",
+          "source": "YT_SEARCH",
+          "label": "Pesquisa do YouTube",
+          "type": "video",
+          "views": 1
+        },
+        {
+          "day": "2026-12-30",
+          "source": "RELATED_VIDEO",
+          "label": "Vídeos Sugeridos",
+          "type": "video",
+          "views": 17
+        },
+        {
+          "day": "2026-12-30",
+          "source": "PLAYLIST",
+          "label": "Playlists",
+          "type": "video",
+          "views": 2
         }
       ],
       "history_30d": [
@@ -16990,7 +17016,7 @@
         {
           "day": "2026-12-30",
           "views": 20,
-          "minutes": 30.0,
+          "minutes": 154.0,
           "net_subs": 0
         },
         {
@@ -17030,9 +17056,9 @@
           "code": "BR",
           "name": "Brasil",
           "flag": "🇧🇷",
-          "views": 2390,
-          "watch_minutes": 4052.0,
-          "pct": 93.9
+          "views": 2409,
+          "watch_minutes": 4205.0,
+          "pct": 94.0
         },
         {
           "code": "PT",
@@ -17056,35 +17082,35 @@
           "device": "MOBILE",
           "label": "Celular / Mobile",
           "icon": "smartphone",
-          "views": 2517,
-          "pct": 77.6
+          "views": 2520,
+          "pct": 77.3
         },
         {
           "device": "TV",
           "label": "TV Conectada",
           "icon": "tv",
-          "views": 524,
-          "pct": 16.2
+          "views": 540,
+          "pct": 16.6
         },
         {
           "device": "TABLET",
           "label": "Tablet",
           "icon": "tablet",
           "views": 109,
-          "pct": 3.4
+          "pct": 3.3
         },
         {
           "device": "DESKTOP",
           "label": "Computador / Desktop",
           "icon": "monitor",
-          "views": 92,
-          "pct": 2.8
+          "views": 93,
+          "pct": 2.9
         }
       ],
       "audience_status": {
         "subscribed_views": 90,
         "subscribed_pct": 2.8,
-        "unsubscribed_views": 3152,
+        "unsubscribed_views": 3172,
         "unsubscribed_pct": 97.2
       },
       "engagement": {
